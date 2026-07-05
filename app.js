@@ -3,7 +3,6 @@ const express = require('express');
 
 const app = express();
 
-const port = 4000;
 
 const githubData = {
 "login": "Yogesh-Prajapat-07",
@@ -59,5 +58,5 @@ app.get('/github', (req,res) => {
 })
 
 app.listen(process.env.PORT,() => {
-    console.log(`Example app listening on port ${port}`);
+    console.log(`Example app listening on port ${process.env.PORT}`);
 });
